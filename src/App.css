@@ -1,0 +1,11 @@
+body, .cardtwo{
+  background: #FBF3F0;
+}
+
+.homepage-bg{
+  background: linear-gradient(159deg, rgba(251, 243, 240, 1) 0%, rgba(251, 243, 240, 1) 61%, rgba(214, 152, 255, 1) 83%, rgba(251, 243, 240, 1) 100%);
+}
+
+.homepage-bg .cardone{
+  background: linear-gradient(0deg,rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 44%, rgba(214, 152, 255, 0.5) 100%, rgba(255, 255, 255, 1) 100%);
+}
